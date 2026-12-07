@@ -900,6 +900,10 @@ const CATEGORIES = [
   {
     "id": "conjunto",
     "label": "Conjuntos"
+  },
+  {
+    "id": "moda-praia",
+    "label": "Moda praia"
   }
 ];
 const CAT_LABELS = Object.fromEntries(CATEGORIES.map(c => [c.id, c.label]));
@@ -941,6 +945,19 @@ function syncFloat(){
 function cartQty(i,d){ cart[i].qty+=d; if(cart[i].qty<1){ removeItem(i); return; } updateCartCount(); renderCart(); }
 
 const PRODUCTS = [
+  {
+    "id": 107,
+    "name": "Novo Produto",
+    "category": "feminino",
+    "price": 0,
+    "emoji": "👗",
+    "img": [],
+    "desc": "",
+    "colors": [],
+    "sizes": [],
+    "unavailable": [],
+    "badge": null
+  },
   {
     "id": 106,
     "name": "camisa oversized",
